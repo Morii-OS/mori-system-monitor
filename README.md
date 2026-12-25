@@ -1,7 +1,6 @@
-# System Monitor
+# Mori System Monitor
 
-The system monitor of Cutefish Desktop. It shows CPU, memory, disk, network
-and GPU usage, and lists the running processes so they can be stopped.
+The system monitor of the Mori desktop: CPU, memory, disk, network and GPU usage, and the running processes, so they can be stopped.
 
 <img src="screenshots/system-monitor.png" alt="System Monitor" width="913">
 
@@ -43,3 +42,25 @@ no code was taken over.
 ## License
 
 BSD-3-Clause; see [LICENSE](LICENSE).
+
+## Part of Mori OS
+
+Mori OS is a personal Linux distribution for people at home on a Mac. Its desktop
+is derived from the [Cutefish](https://github.com/cutefishos) desktop, and this
+repository is Mori's copy of
+[`cutefishos/system-monitor`](https://github.com/cutefishos/system-monitor).
+
+**What stays upstream's name, and why.** The code keeps the names it was written with: `cutefish_*` libraries and CMake targets, `org.cutefish.*` D-Bus services, Debian package names, desktop-entry identifiers. They are the interface other software already uses, so renaming them would break machines rather than make a point. The product name a person sees — the session, the menus, the about box, the ISO — is Mori's.
+
+**Provenance.** No commit was rewritten and no licence header was changed during
+the migration, so `git log` and `git blame` in this repository still name the
+original authors. The licence terms of each component and the record of what Mori
+is built on live in
+[`mori-os`](https://github.com/Morii-OS/mori-os) — see
+[docs/architecture.md](https://github.com/Morii-OS/mori-os/blob/main/docs/architecture.md)
+for how the pieces fit.
+
+**Build.** This repository is compiled and tested by Mori's own continuous
+integration, the reusable workflows in
+[`Morii-OS/.github`](https://github.com/Morii-OS/.github), against Mori sources on
+every push and pull request.
